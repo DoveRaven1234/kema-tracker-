@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "mode": "static",
   "for": [
+    {
+      "title": "Korean entertainment revenue rises, but companies struggle to turn global fame into profit",
+      "source": "Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUnItUFc3ejRXeC04SDB5RS1pMFhoNmdfR3BLVlJ0cGtUbFV6MVBQdGFYU2RSV2JPQ0ZHLW8zQWc4dFR4bS1lNm5sQlFVeUd6Q1Q3bGxYektZeE5zTlhrZnBpTUM5YkEwd05pNUpCTWdPbTM5NEtDVGhYV0Z4LW9pdGJNRXN4UkktNkItd0dFZnY4OVhZcmdKeGZIUk13SWRIYnZaQUlUSWRRMmpvQW1WUmFreUVVQkV0Smd0Q3RVLXBDa2lMUUtDMDY3elpPMnJXdXlkZmJPbDkwR3JjVHZaQw?oc=5",
+      "date": "Thu, 10 Dec 2026 09:42:51 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 4
+    },
     {
       "title": "BTS-nomics, overseas investment strategy, and the future of K-pop: 5 things we learned on HYBE’s Q1 earnings call",
       "source": "Music Business Worldwide",
@@ -16,33 +25,6 @@
       "source": "Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFQzWnlqSFNvdWlvQ2E5M0VBQVRscFE2dWZEVUhYMm50Q25aVWhaTFlyZ2UyalY5Qk9RczVoNjhHbTVaSEZUNGVmX2xXSE96OS13RXRfRzZidFdJU2lySG1nRGFUUWFpTE00YkhKdUJMbkliM1p2VlE5QVBfb3B4OE1TMERydGFQ0gGcAUFVX3lxTFAxZzYyai1iZ2RhTVNJSGZtaGU2aVFMWlFlSkpzeHhxT2s5aDZ1VTIwT2ZlbmZRS1R5bDFQLW1rZE52R21uQTNlYWlPZlFxaUtsb1EteWFxYlBoQS1pYkdmNHZ1a3dKRWFXMW43Mm1PMjRya3BfRTJnMWlCWWpuS0Y4amM3ZmNON0ZFem5JR3hLb05BeHltQ2llTnF0Xw?oc=5",
       "date": "Wed, 09 Dec 2026 06:20:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 2
-    },
-    {
-      "title": "Japan Falls to No. 3 in K-Pop Album Exports at 17.7% as U.S., China Take Top Spots - K-EnterTech Hub",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4enkybnl0MWNaTXYzMUhjZlAybWgwaThLX2d6alZ2TTlUVFZMbE81anZnZ3VxbXlQNjQ1cjlxREtaTVlNazZ4SDk4OUJOLXhnTXBsUFpTTDRGMGFWcGkwbzdVTlJFQWsxLUJwUVp2ckRlZw?oc=5",
-      "date": "Mon, 07 Dec 2026 15:23:41 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 2
-    },
-    {
-      "title": "KRW 4 Billion Can Grow to KRW 100 Billion, While KRW 170 Billion Can Shrink to KRW 40 Billion... Where Is the \"Exit\" for K-pop Investments? [Betting on Your Favorite] 5",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkWUpNcTFMY3Z2X0NfYVFNR001U044ekF5WEl6WDN1SFpiTktUSldRdHpUZWUyQkx3WjF3U2VzTldQT0VITHZ5MGQ5aW1Jb2FtbjlGeUhwRHpJczJLb0pXaUxtRWk?oc=5",
-      "date": "Thu, 03 Dec 2026 09:22:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 4
-    },
-    {
-      "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbHFaNm94N1dxVWE5alhtN2hVclZMT3hobHU4LWdkcWFZYk96b3VxVTRnSDRBZnJuUjAtaUhKTlJUOERMMnBKdEpjaVQxNDB3bzVXYmFGN25IWnZNX0ZObEJoRGU?oc=5",
-      "date": "Sun, 06 Dec 2026 23:00:00 GMT",
       "snippet": "",
       "side": "for",
       "confidence": 2
@@ -66,19 +48,28 @@
       "confidence": 4
     },
     {
-      "title": "SM Entertainment posts 15 percent revenue growth in Q2 on concert boom",
-      "source": "Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTV90V3FOSVZyNl9hM1NJUjhMcEVlY3BSS3kyWnlOTkl1RmFzS2ZyeS1BbGF1cE40YlczX3lJLVZOYVZwemM0LWdUSUN1TGNWNjF6cmJVUkFqS3JFRXgwVkVsb3NJVU9NaHJRQVlkbzBwSFU3M04wOWZSd19KRzY4YmI0bVJWLUZMdGdNVXZiNVBfUmQtMzM3eVMzNFZudTNSd0lmY2VleGJ2VkI4VG1seGNETkFBekt0RXpVcGtjcVM?oc=5",
-      "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "title": "Global K-Pop Event Market Set to Reach USD 17.44 Billion by 2035 Amid Rising Fan Engagement and Hybrid Event Growth",
+      "source": "EIN News",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY181ekZwVm01UGpFZVBkTXVqSmEtbUlrSG5sUWwzWkJHbnBpT0NJR0VVOUtzN25CSTVwVXIwODREaGlqR3R4YmdJdHhZQk1rd1BXOEdoMXM3d1RCdUVDX2NCSmlKaWJaVkpDSFpKTFRXbmZKTi1jWnJJLTlieWRkWTVKUHJpX2FPY1VBZDFHRlpHSzVLdHpFaU5nVTI5cGFNaVZtZy0wMjF6RTFBOVh5N3ZmSVRBaXZ3a005R1FYQVRGckhiQU1hdDdKSl9xNEt3aDVCWmd6bkxoUjJtbzJGR2tCblo3Q1F3RFQ2MXZ3?oc=5",
+      "date": "Fri, 26 Jun 2026 07:00:00 GMT",
       "snippet": "",
       "side": "for",
       "confidence": 4
     },
     {
-      "title": "Global K-Pop Event Market Set to Reach USD 17.44 Billion by 2035 Amid Rising Fan Engagement and Hybrid Event Growth",
-      "source": "EIN News",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY181ekZwVm01UGpFZVBkTXVqSmEtbUlrSG5sUWwzWkJHbnBpT0NJR0VVOUtzN25CSTVwVXIwODREaGlqR3R4YmdJdHhZQk1rd1BXOEdoMXM3d1RCdUVDX2NCSmlKaWJaVkpDSFpKTFRXbmZKTi1jWnJJLTlieWRkWTVKUHJpX2FPY1VBZDFHRlpHSzVLdHpFaU5nVTI5cGFNaVZtZy0wMjF6RTFBOVh5N3ZmSVRBaXZ3a005R1FYQVRGckhiQU1hdDdKSl9xNEt3aDVCWmd6bkxoUjJtbzJGR2tCblo3Q1F3RFQ2MXZ3?oc=5",
-      "date": "Fri, 26 Jun 2026 07:00:00 GMT",
+      "title": "K-Pop Idol's 8,000% Stock Return Confession Reignites Underage Investment Frenzy in South Korea",
+      "source": "finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZzZtU0FPdXE3a0ZsNTlxLUpScnJOOFRoX2xJSW5ubnZxLUs1UXgtOWJ6YlRQMWQ5bVRiOHp0aHVySlFaYXVuUzhGZ3Nqc01acmVVQ0pSNW82TG5Jd0ZtYg?oc=5",
+      "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 4
+    },
+    {
+      "title": "SM Entertainment posts 15 percent revenue growth in Q2 on concert boom",
+      "source": "Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTV90V3FOSVZyNl9hM1NJUjhMcEVlY3BSS3kyWnlOTkl1RmFzS2ZyeS1BbGF1cE40YlczX3lJLVZOYVZwemM0LWdUSUN1TGNWNjF6cmJVUkFqS3JFRXgwVkVsb3NJVU9NaHJRQVlkbzBwSFU3M04wOWZSd19KRzY4YmI0bVJWLUZMdGdNVXZiNVBfUmQtMzM3eVMzNFZudTNSd0lmY2VleGJ2VkI4VG1seGNETkFBekt0RXpVcGtjcVM?oc=5",
+      "date": "Wed, 05 Aug 2026 07:00:00 GMT",
       "snippet": "",
       "side": "for",
       "confidence": 4
@@ -111,24 +102,6 @@
       "confidence": 4
     },
     {
-      "title": "Hybe posts record-high revenue last year, profit plunges 73%",
-      "source": "The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUJ3SzNBX0pscFdVa0RMQ2pkMFZpQ0hCbXdBdlBSdjdqZzRUVWwwNFFRVmJQOHpFTkN5c1VnaVFodUhOcTA0RkdIMkJZM21USU5KTUFMdlY4RjFuVFdCLVNxVmV1bzZDOHdBX2hvOTdBMEFUNXpvMHFtYmxRUkR1NWFYb2JrUFBpZVFKNGQ3TWJ4dUJORnZ0NDdJeTVqX1daTGdUMUdiTFlEZ2xIcFJ2Y3JxVXR6Y0HSAbwBQVVfeXFMT3JHRW5jT25ZOWpNd3dfdzdKYlhxOEJZV2ZxZk1USGJZQzB5cnlYUlpvejhaQTZjWTZieE9Ga01iVXZONzN3MzRlUVBTVUJQQ193V0ZUSElTSHNNU0lRYUpXRldlWjhjSXhfV0lOeE5VVk56YlI2aFBNXzQ1N0RaeTE1QVBDZENDRnhPNlo1ZlJhaFRDakE0S1pCRE83bHZIZUNtRDlrejAwUllrY3lMdktmRm92eE1Cb05KOEQ?oc=5",
-      "date": "Thu, 12 Feb 2026 08:00:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 4
-    },
-    {
-      "title": "BTS is thriving. So why are K-pop stocks crashing?",
-      "source": "Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFZIYTFDTVg3MXVWbUtPby1KUnFseXQ1RmxYSGwtVU1NWl9LeV9hUk1ob0lqenVtR240QVF1dFdDblJMbmtPSU5MQzdjMndRVmZUamYxdGlzYUdvd1ZxSUFZOHNlUjRYTmx2RFpCWG9TeEw1R2VNZkZMZS1kbmdoUHFTYXozRG5FaHo3UDB4UzU3WUZYbHRpNms3bDEwTk5IMUhpZ3hEejI?oc=5",
-      "date": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "snippet": "BTS is thriving. So why are K-pop stocks crashing?&nbsp;&nbsp;Korea JoongAng Daily",
-      "side": "for",
-      "confidence": 3
-    },
-    {
       "title": "Hybe expands global push with India audition",
       "source": "The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0eW5WVXpDblhycDlCSUc3aTZEWjl4alo4NFpTZFpmQnVXTU1NZ3g0WlRCU19xdHBwMEl0UzlhenM2OE5wUzlKWF84cC1zU0o1NGNNeGhsSQ?oc=5",
@@ -136,6 +109,33 @@
       "snippet": "Hybe expands global push with India audition&nbsp;&nbsp;The Korea Herald",
       "side": "for",
       "confidence": 3
+    },
+    {
+      "title": "Cortis — K-Pop Phenomenon Achieves Rapid Global Success in Just One Year",
+      "source": "The Korea Daily",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b2ZrVUdOZU1LcHZSTkVSQXJVaHVzSGtXcUNzelBoeGR0cTUxWXBUSlptLWNaWDFweFVqMjdhYkpvWkF2TnNwSWw3d3ZTRWJGcS1KVUpKMG1LMHhtY3NRVS1iNlNXVE52WTUxZQ?oc=5",
+      "date": "Fri, 04 Dec 2026 09:14:10 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
+    },
+    {
+      "title": "K-pop contracts bite back, Danielle’s exit exposes industry’s billion-won trap",
+      "source": "thechronicle.com.ph",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzUyU2gydEk4MzViQU4yc1Y0VXpzWUJ0UWt4WmdGMlRwbGl6WmZJUlNfbUI3VEpJVUY1YlFRYnpZY3BsRWNmMEljOTZuNGlTSGNmenNURU9URnk0SkNPWG4xcHNZel9ORDlpamxzSVV6amI1NG1BNlN0UktSWXk4TTA3N3piQ0hMcExMX3ZBd25rTFlfSDBhSVBTM3pwSTZoODF1cmZrMA?oc=5",
+      "date": "Tue, 30 Dec 2025 08:00:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
+    },
+    {
+      "title": "2025 K-pop: between global success and internal strain",
+      "source": "Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKbHFrNzVva3lrMERHYVk3MGU1bGRLYV9oVTZ3Zmp6Sm05VjcwYzRxUC11UGpkSDFEcExvb0RsNldqRW5uTlZiNW9vei1YNDh1eTFoYW9CQTZqaG8?oc=5",
+      "date": "Tue, 30 Dec 2025 08:00:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
     }
   ],
   "against": [
@@ -257,19 +257,19 @@
       "confidence": 2
     },
     {
-      "title": "BTS comeback concert at Gwanghwamun triggers backlash; K-Pop stars could face lawsuit",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeUlWT1I0dVlkblA2bDhYUG5JdExoMUdTUWhNdlJST3lkTE1Iek9HWUdDSE9RWTNqMVU2dkhROVZkQUpYOVJWQnBMbTFkdnN0aXBsX2RVVm42TW11WmppcDdqUVNfY1l5NTJfcTNBYkxfa2N5aWJOMG1HdlozZW85cHhpRUZuTVJKa3lWRzRkV3NNQ21jQkUxRzBuMktiSGdyRXFoMGtoMEJoTzQyOVJ4MUx4Q09GLUpZemtwdk91RHVodzloS1FzQnhCTTRnU0MxMnI4TFAxWW8xbVhHZ280dDZZOXg4Y2E3b09WN21zZWRzUEJlejZmMEhJZXRnT3I3YW15anFva0tEeU1RNVA0Z0hBNNIBmAJBVV95cUxPdXNSQWRMZ3l2b0ZzczB4elpuVnNiNDJlZ1A1VXY5YnJiMHdmc2pJclVOZk5fM2xHMXNhMDNESUt5ajEzc2xRTGFXSnJ1dEI3UW8wcjl6T3FlQWE1OHVPT3NBclo5QllmSWVaMkpkTkFYX19pdnI0UDZPX0J6VlBsY1Z0LWxTaFNnd0pOeXllZ0xZU1Roeml6SW9IZ290bW9fWU9TbV9Dak5zamwxWmRLcGtOYXNHbG00U1NNT1dCd0NveTJlYnJFV0RMR3pyX01lelZPeWdmZ0g0ZHRUVk1udnFtd1drbTVIbWgwSXlVR1pJXzBDRTM0V1U2SGE2QjFvanFUZ0N0QkIzNE1LQmhaZXJYVVM0RXRn?oc=5",
-      "date": "Mon, 23 Mar 2026 07:00:00 GMT",
+      "title": "K-Pop Idol Danielle Launches New Instagram Account Amid Group Exit, Lawsuit",
+      "source": "When In Manila",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYW1hcVhaWTNYdnN4clJiV3BZUkJDS3psLVFlY2ZzNDI5RllOVXVLQUtFUE1oZTFueUxPVlpaOV84amtpMHhxOFFjMHJtdmlYMHNfU2RWTW85dW1CUmplT1VuNkhqWkQ3R3BGd05OOEhHa1lSeXIxVjhZOFpTWng1VnIzdHBUZmxnNWhpckhB?oc=5",
+      "date": "Mon, 12 Jan 2026 08:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 2
     },
     {
-      "title": "HYBE in Crisis— NewJeans Faced with Shocking Lawsuit Over \"How Sweet\"",
-      "source": "Dojeon Media",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGpjaVNKSEsxbXdvQVFzckI0RjdYcER5YVRHSlNXUjdTWUN4b0hhVzF3cnpJRjNDQy1fUENyZjE4RHpaS0xBU1ZGTDBUcnZSZmZDa1ZqSzM2eHE2RllxMkw4TGtkNngtcnNGYTZacFA2SFNpWGQzVEJjQ2hOVUcwQlh5RjdRdVZXak5PVUxQRWF4azAwUEJpM3d4ZnNYR2xC?oc=5",
-      "date": "Tue, 19 May 2026 07:00:00 GMT",
+      "title": "BTS comeback concert at Gwanghwamun triggers backlash; K-Pop stars could face lawsuit",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeUlWT1I0dVlkblA2bDhYUG5JdExoMUdTUWhNdlJST3lkTE1Iek9HWUdDSE9RWTNqMVU2dkhROVZkQUpYOVJWQnBMbTFkdnN0aXBsX2RVVm42TW11WmppcDdqUVNfY1l5NTJfcTNBYkxfa2N5aWJOMG1HdlozZW85cHhpRUZuTVJKa3lWRzRkV3NNQ21jQkUxRzBuMktiSGdyRXFoMGtoMEJoTzQyOVJ4MUx4Q09GLUpZemtwdk91RHVodzloS1FzQnhCTTRnU0MxMnI4TFAxWW8xbVhHZ280dDZZOXg4Y2E3b09WN21zZWRzUEJlejZmMEhJZXRnT3I3YW15anFva0tEeU1RNVA0Z0hBNNIBmAJBVV95cUxPdXNSQWRMZ3l2b0ZzczB4elpuVnNiNDJlZ1A1VXY5YnJiMHdmc2pJclVOZk5fM2xHMXNhMDNESUt5ajEzc2xRTGFXSnJ1dEI3UW8wcjl6T3FlQWE1OHVPT3NBclo5QllmSWVaMkpkTkFYX19pdnI0UDZPX0J6VlBsY1Z0LWxTaFNnd0pOeXllZ0xZU1Roeml6SW9IZ290bW9fWU9TbV9Dak5zamwxWmRLcGtOYXNHbG00U1NNT1dCd0NveTJlYnJFV0RMR3pyX01lelZPeWdmZ0g0ZHRUVk1udnFtd1drbTVIbWgwSXlVR1pJXzBDRTM0V1U2SGE2QjFvanFUZ0N0QkIzNE1LQmhaZXJYVVM0RXRn?oc=5",
+      "date": "Mon, 23 Mar 2026 07:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 2
