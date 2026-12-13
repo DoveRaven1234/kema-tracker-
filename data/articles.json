@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "mode": "static",
   "for": [
-    {
-      "title": "Korean entertainment revenue rises, but companies struggle to turn global fame into profit",
-      "source": "Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUnItUFc3ejRXeC04SDB5RS1pMFhoNmdfR3BLVlJ0cGtUbFV6MVBQdGFYU2RSV2JPQ0ZHLW8zQWc4dFR4bS1lNm5sQlFVeUd6Q1Q3bGxYektZeE5zTlhrZnBpTUM5YkEwd05pNUpCTWdPbTM5NEtDVGhYV0Z4LW9pdGJNRXN4UkktNkItd0dFZnY4OVhZcmdKeGZIUk13SWRIYnZaQUlUSWRRMmpvQW1WUmFreUVVQkV0Smd0Q3RVLXBDa2lMUUtDMDY3elpPMnJXdXlkZmJPbDkwR3JjVHZaQw?oc=5",
-      "date": "Thu, 10 Dec 2026 09:42:51 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 4
-    },
     {
       "title": "K-Pop Stocks Face Target Price Cuts Despite Earnings Growth: 'No New Growth Engine, No Rally'",
       "source": "finance.biggo.com",
@@ -28,6 +19,33 @@
       "snippet": "",
       "side": "for",
       "confidence": 6
+    },
+    {
+      "title": "Korean entertainment revenue rises, but companies struggle to turn global fame into profit",
+      "source": "Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUnItUFc3ejRXeC04SDB5RS1pMFhoNmdfR3BLVlJ0cGtUbFV6MVBQdGFYU2RSV2JPQ0ZHLW8zQWc4dFR4bS1lNm5sQlFVeUd6Q1Q3bGxYektZeE5zTlhrZnBpTUM5YkEwd05pNUpCTWdPbTM5NEtDVGhYV0Z4LW9pdGJNRXN4UkktNkItd0dFZnY4OVhZcmdKeGZIUk13SWRIYnZaQUlUSWRRMmpvQW1WUmFreUVVQkV0Smd0Q3RVLXBDa2lMUUtDMDY3elpPMnJXdXlkZmJPbDkwR3JjVHZaQw?oc=5",
+      "date": "Thu, 10 Dec 2026 09:42:51 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 4
+    },
+    {
+      "title": "Kakao Entertainment Drives K-Indie Ecosystem Growth Cycle",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzM1UTJPcXViTHQ5c2UyU0s1Q2RLYTBXXzZRdWJ3eloyaWxwWWI5MkFHY3YwQkpySDhOalBPZnJFbTZZSjh2WXhBVUpONXhRWTZpNndHMDB3bWJGVjNCVEZBZjZUdi1SclQzNjJTUmE5c2JVWTRDLU5YMTR2aHJBN2w0Y2VpNTF6elR4RUVn?oc=5",
+      "date": "Sun, 13 Dec 2026 02:37:49 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
+    },
+    {
+      "title": "Kakao Entertainment builds K-indie growth cycle from discovery to album production",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGw3Z3RzWHlBS09jbjhSRmh0VTAtdmxuWVpJdXRpVVpuUC1PQXhVNmY1M1NlRWFSTzRLaFRHNU5BdnN1RUpfTnFVWVgzcnk3bkdtS1NwaDhiX29HZTM1V2ZNRENzdDB1dXRzQnN1dEVNRDhoWHpJQnJORHFSeS1nZVl1eG5mLVZK0gGcAUFVX3lxTE5SMnM2QlNqY3pWTGJYcWdCM3d6TjVoRzNIdU1vZ3pCWjZoOWpEU0NkelIybFpad1lrQk5PT0VqQVQzTGJVQXZIdTZtQ3cxZ09lTjhtaHFDM29sTk5xdnpDQUQ3d1NTbmhBaUR1MWN0bG5GYUpVSzNZaHBabFptcENfMU5OR1BQMXZQN00xdmYyOVNoWkVLbnBjTHY4Uw?oc=5",
+      "date": "Sun, 13 Dec 2026 02:30:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
     },
     {
       "title": "K-pop's global success boosts South Korea's soft power and tourism",
@@ -84,15 +102,6 @@
       "confidence": 4
     },
     {
-      "title": "Hybe posts record-high revenue last year, profit plunges 73%",
-      "source": "The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUJ3SzNBX0pscFdVa0RMQ2pkMFZpQ0hCbXdBdlBSdjdqZzRUVWwwNFFRVmJQOHpFTkN5c1VnaVFodUhOcTA0RkdIMkJZM21USU5KTUFMdlY4RjFuVFdCLVNxVmV1bzZDOHdBX2hvOTdBMEFUNXpvMHFtYmxRUkR1NWFYb2JrUFBpZVFKNGQ3TWJ4dUJORnZ0NDdJeTVqX1daTGdUMUdiTFlEZ2xIcFJ2Y3JxVXR6Y0HSAbwBQVVfeXFMT3JHRW5jT25ZOWpNd3dfdzdKYlhxOEJZV2ZxZk1USGJZQzB5cnlYUlpvejhaQTZjWTZieE9Ga01iVXZONzN3MzRlUVBTVUJQQ193V0ZUSElTSHNNU0lRYUpXRldlWjhjSXhfV0lOeE5VVk56YlI2aFBNXzQ1N0RaeTE1QVBDZENDRnhPNlo1ZlJhaFRDakE0S1pCRE83bHZIZUNtRDlrejAwUllrY3lMdktmRm92eE1Cb05KOEQ?oc=5",
-      "date": "Thu, 12 Feb 2026 08:00:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 4
-    },
-    {
       "title": "HYBE generated over half a billion dollars in Q3, as K-Pop company’s concert revenues surge 231% YoY",
       "source": "Music Business Worldwide",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWwzV0RCbWY5Wmh1a2pvUy0tM1hIM21zT0Itc2o3WUZwTVZFWGtJWVZMS2pyRGVIdnM0cldzTFQwakRVeHNPVUtmREwwLU0zcTRlRXcwSnJnNlNaOWN2dUVRQzNqSlZldkpRMEpKQkp5X1B3X1c4U1JGeDZkV0tMa3F5Z2RyX25SMjN1RTVrem95MUNSVjhKVlZqeGx1ZzNlMzFTTmhBUS15MkhVMGM5ejRjU3UtV2JXZXZUZnotZ3JYdm43RlN2d3A5SGE?oc=5",
@@ -102,9 +111,18 @@
       "confidence": 4
     },
     {
+      "title": "Hybe posts record-high revenue last year, profit plunges 73%",
+      "source": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUJ3SzNBX0pscFdVa0RMQ2pkMFZpQ0hCbXdBdlBSdjdqZzRUVWwwNFFRVmJQOHpFTkN5c1VnaVFodUhOcTA0RkdIMkJZM21USU5KTUFMdlY4RjFuVFdCLVNxVmV1bzZDOHdBX2hvOTdBMEFUNXpvMHFtYmxRUkR1NWFYb2JrUFBpZVFKNGQ3TWJ4dUJORnZ0NDdJeTVqX1daTGdUMUdiTFlEZ2xIcFJ2Y3JxVXR6Y0HSAbwBQVVfeXFMT3JHRW5jT25ZOWpNd3dfdzdKYlhxOEJZV2ZxZk1USGJZQzB5cnlYUlpvejhaQTZjWTZieE9Ga01iVXZONzN3MzRlUVBTVUJQQ193V0ZUSElTSHNNU0lRYUpXRldlWjhjSXhfV0lOeE5VVk56YlI2aFBNXzQ1N0RaeTE1QVBDZENDRnhPNlo1ZlJhaFRDakE0S1pCRE83bHZIZUNtRDlrejAwUllrY3lMdktmRm92eE1Cb05KOEQ?oc=5",
+      "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 4
+    },
+    {
       "title": "Cortis shows domestic hits can strengthen K-pop’s global success",
       "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFQzWnlqSFNvdWlvQ2E5M0VBQVRscFE2dWZEVUhYMm50Q25aVWhaTFlyZ2UyalY5Qk9RczVoNjhHbTVaSEZUNGVmX2xXSE96OS13RXRfRzZidFdJU2lySG1nRGFUUWFpTE00YkhKdUJMbkliM1p2VlE5QVBfb3B4OE1TMERydGFQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFQzWnlqSFNvdWlvQ2E5M0VBQVRscFE2dWZEVUhYMm50Q25aVWhaTFlyZ2UyalY5Qk9RczVoNjhHbTVaSEZUNGVmX2xXSE96OS13RXRfRzZidFdJU2lySG1nRGFUUWFpTE00YkhKdUJMbkliM1p2VlE5QVBfb3B4OE1TMERydGFQ0gGcAUFVX3lxTFAxZzYyai1iZ2RhTVNJSGZtaGU2aVFMWlFlSkpzeHhxT2s5aDZ1VTIwT2ZlbmZRS1R5bDFQLW1rZE52R21uQTNlYWlPZlFxaUtsb1EteWFxYlBoQS1pYkdmNHZ1a3dKRWFXMW43Mm1PMjRya3BfRTJnMWlCWWpuS0Y4amM3ZmNON0ZFem5JR3hLb05BeHltQ2llTnF0Xw?oc=5",
       "date": "Wed, 09 Dec 2026 06:20:00 GMT",
       "snippet": "",
       "side": "for",
@@ -118,24 +136,6 @@
       "snippet": "Hybe expands global push with India audition&nbsp;&nbsp;The Korea Herald",
       "side": "for",
       "confidence": 3
-    },
-    {
-      "title": "K-pop contracts bite back, Danielle’s exit exposes industry’s billion-won trap",
-      "source": "thechronicle.com.ph",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzUyU2gydEk4MzViQU4yc1Y0VXpzWUJ0UWt4WmdGMlRwbGl6WmZJUlNfbUI3VEpJVUY1YlFRYnpZY3BsRWNmMEljOTZuNGlTSGNmenNURU9URnk0SkNPWG4xcHNZel9ORDlpamxzSVV6amI1NG1BNlN0UktSWXk4TTA3N3piQ0hMcExMX3ZBd25rTFlfSDBhSVBTM3pwSTZoODF1cmZrMA?oc=5",
-      "date": "Tue, 30 Dec 2025 08:00:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 2
-    },
-    {
-      "title": "Cortis — K-Pop Phenomenon Achieves Rapid Global Success in Just One Year",
-      "source": "The Korea Daily",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b2ZrVUdOZU1LcHZSTkVSQXJVaHVzSGtXcUNzelBoeGR0cTUxWXBUSlptLWNaWDFweFVqMjdhYkpvWkF2TnNwSWw3d3ZTRWJGcS1KVUpKMG1LMHhtY3NRVS1iNlNXVE52WTUxZQ?oc=5",
-      "date": "Fri, 04 Dec 2026 09:14:10 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 2
     }
   ],
   "against": [
@@ -230,6 +230,15 @@
       "confidence": 4
     },
     {
+      "title": "NewJeans' contract details revealed, HYBE responds to questions over artist rights and restrictions",
+      "source": "WION",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnpUblRlMzJfNUUtYjZNblhHdk1rZWpVb2E1a3dsRGNobnZIZktTQVVTUVlZTzE3UWtDQW5kMTNxYTNTUDRReng4aWU5a1V2eTlIZnpOd0ItU3dYVV81NXhXV3FGZ2FaYmxuckdIdldVbEV0em5ucGsyT0JYak1YSC0tVktTQkpPaWFydER2eUFuX3R3NG9QN0Uwb25WSFJxeTZ2dGFjQ0lSRmViWi1BcV9NWTBuaUMtSlRfUEFVUUV4Q2xya252MEZzNm55NHFKbjR1WS1tejkzcTVIUDNxb1ZpTdIB6AFBVV95cUxQTE1NdEtuT0pIN1Y5NllMVnEzaHpZalNhV1pkTlZaanc2alBHREJOeWdqWk1qQWlhbGtSc1pNWVdLYnAwYk1aN1hIYVE4bUVkTHMwMmZJb0RZSEVjdjZiaG44WUh6cDN0MGxsekV4ZDc3cTlMWVVtMjlReFFKRG1ZcUxhZ083MmNvZ3QxRVJkVlU1SnpRczF3T2lZNEhpdmE3RTBiNWkwSVRvMmpQUW5RZVBUd1UxbFktcEVFbW1FUlk2dmV4TUx1Y0VCWm56M052eG1BUTdDWk9FMEtLT0VndWZqTnNIcms1?oc=5",
+      "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "snippet": "",
+      "side": "against",
+      "confidence": 4
+    },
+    {
       "title": "'I TRULY CHERISH EVERY MOMENT OF THIS JOURNEY.'\n\nK-pop star TEN is leaving SM Entertainment after concluding his exclusive contract to \"take on new challenges, explore new possibilities, and discover new versions\" of himself.\n\nLink to full story in the comments section. - Facebook",
       "source": "Google News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEs4R1VYVy1CckRqNk04b0pUbVR0WEd4bi1aY0N4VkdTc29WZVdPaGdST213RlNKeGFWS0ZGemc1VDdDZW5kRmZkTUtkWWI4ZzJGLTItYzJlVk9RNEdhUUlDdnpmb1B2RmtPQXZja2NQWGp3Y1ZhUHBCdk8tcHRzTGdoQlp5UlRVWWJNajNTbUVlMmNuRnJCM0U3RjVnQjVXQ2ZpOHE4N1g2MFQ0b1VlTVJzaXJsNnk4aTdYYXpIQjc2bFNySHVpQVpBLUc2ZFhQclhXYWV2Zw?oc=5",
@@ -261,15 +270,6 @@
       "source": "Korea JoongAng Daily",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXloU0lLWHEwQlplcE5XWTIyYVphWlRKbWV5TjdTWUhNM3FIeUZ2S0R6X2NJTHlSS1ZUNWk5QlVmaHp4WGJJQkRpRXZCU2JxZ3dyVXl5OEdWNmxZSm5Za3J1UWxPWUQ1U0lCQnVuQnpXamlNTE5tejhpMzJzN0pURVJSYjVRM1VtaV9CUGtpRkxIWjZTYTJYU3JfMWFWM0piZmRCUnp5Q1d2LS1N?oc=5",
       "date": "Wed, 17 Sep 2025 07:00:00 GMT",
-      "snippet": "",
-      "side": "against",
-      "confidence": 2
-    },
-    {
-      "title": "TV5 News. . #FrontlineTonight | Hindi na magpapatuloy as Newjeans member si Danielle Marsh.\n\nTinapos na kasi ng management ng grupo na ADOR ang exclusive contract ng K-Pop idol.\n\nFor more videos, visit us at www.news5.com.ph - Facebook",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW9ublNyVmtSd2owZFNJWnoyd2dFV0J1MnZFeUxha1Nacm1NemVYZ1lhY3dFRXl2M1lUZ3dBd3B6ZnZjSmw3cjFWaFRpd214aFlnQ01Vd2hyWWJzUzF1VkM3eFVQNzA3ek5yd1dZWWh3S2JQYlo1V3BIaUt4ZDB4U0hSeFV2N2JXSFNxeTA2bG16RVJqdzhDbDVORHg5c29DdWtDZXBmcUdsenBnUFM1TlgtV2VZRnYtTGlaYWdpdmRlRC1qOFd5bk43QTdKV3U1RkdN?oc=5",
-      "date": "Mon, 29 Dec 2025 08:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 2
