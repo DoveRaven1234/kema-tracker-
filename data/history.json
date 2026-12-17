@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-08-14",
-    "tilt": 49,
-    "issues": {
-      "economy": 14,
-      "trainee": 1,
-      "contracts": 15
-    },
-    "sources": 24
-  },
-  {
     "date": "2026-08-15",
     "tilt": 46,
     "issues": {
@@ -1246,5 +1236,16 @@
       "regulation": 4
     },
     "sources": 22
+  },
+  {
+    "date": "2026-12-17",
+    "tilt": 46,
+    "issues": {
+      "economy": 14,
+      "trainee": 1,
+      "contracts": 14,
+      "regulation": 1
+    },
+    "sources": 25
   }
 ]
