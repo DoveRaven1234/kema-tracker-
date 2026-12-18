@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "mode": "static",
   "for": [
     {
@@ -93,15 +93,6 @@
       "confidence": 4
     },
     {
-      "title": "HYBE generated over half a billion dollars in Q3, as K-Pop company’s concert revenues surge 231% YoY",
-      "source": "Music Business Worldwide",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWwzV0RCbWY5Wmh1a2pvUy0tM1hIM21zT0Itc2o3WUZwTVZFWGtJWVZMS2pyRGVIdnM0cldzTFQwakRVeHNPVUtmREwwLU0zcTRlRXcwSnJnNlNaOWN2dUVRQzNqSlZldkpRMEpKQkp5X1B3X1c4U1JGeDZkV0tMa3F5Z2RyX25SMjN1RTVrem95MUNSVjhKVlZqeGx1ZzNlMzFTTmhBUS15MkhVMGM5ejRjU3UtV2JXZXZUZnotZ3JYdm43RlN2d3A5SGE?oc=5",
-      "date": "Mon, 10 Nov 2025 08:00:00 GMT",
-      "snippet": "",
-      "side": "for",
-      "confidence": 4
-    },
-    {
       "title": "Hybe expands global push with India audition",
       "source": "The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0eW5WVXpDblhycDlCSUc3aTZEWjl4alo4NFpTZFpmQnVXTU1NZ3g0WlRCU19xdHBwMEl0UzlhenM2OE5wUzlKWF84cC1zU0o1NGNNeGhsSQ?oc=5",
@@ -109,6 +100,15 @@
       "snippet": "Hybe expands global push with India audition&nbsp;&nbsp;The Korea Herald",
       "side": "for",
       "confidence": 3
+    },
+    {
+      "title": "K-pop contracts bite back, Danielle’s exit exposes industry’s billion-won trap",
+      "source": "thechronicle.com.ph",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzUyU2gydEk4MzViQU4yc1Y0VXpzWUJ0UWt4WmdGMlRwbGl6WmZJUlNfbUI3VEpJVUY1YlFRYnpZY3BsRWNmMEljOTZuNGlTSGNmenNURU9URnk0SkNPWG4xcHNZel9ORDlpamxzSVV6amI1NG1BNlN0UktSWXk4TTA3N3piQ0hMcExMX3ZBd25rTFlfSDBhSVBTM3pwSTZoODF1cmZrMA?oc=5",
+      "date": "Tue, 30 Dec 2025 08:00:00 GMT",
+      "snippet": "",
+      "side": "for",
+      "confidence": 2
     },
     {
       "title": "2025 K-pop: between global success and internal strain",
@@ -129,10 +129,10 @@
       "confidence": 2
     },
     {
-      "title": "Stray Kids' 'MEGAVERSE' hits new milestone; K-Pop's rising stars score 100 Million views - WATCH",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOR2g2LU1RcHY0RjZtcElpaF9CblZmZlByb2hPUDZRUC1sX2VkM1FWeWdHUlF1S1QySXFaS0s3blVKQ0ZtRVlMSjc2dFI1S0VYekFoRkxIU3hWSFpUc3hYSkJVdjQ4VmxCbkpLa3AzcVNoYmFFYzFtQ19LT1g1WnExT2FGTnROZ2IzTk1vclZqWFZJT294ck1TRUVPMzRmc0ZpaWxFbi1ZY0VxMnJxeVlkZDc4eGdCaHU0cWFGYmp2SXI0VGNTSzdLNXhBQlJhWXU1ellBY2Q4TjN5aDRCclFIM2dDZGlja1hvQTJSVlcxNUhrSDNDM1FqX21TN0ZuUDI3TzhDTGM1cmU0YkV1eV9n0gGUAkFVX3lxTE43Yi1zenhlOG0zcmltdXc3VmdLMWdDaTczSnItRWFUcUgyS2ZRWHJZaTIzRDJBVFhRM19fbU1rUGRTaWg3NENwY2piRFRodURxc1FRSVZkTTJmaVRXZEJ6Ukh4dkU2MVZBWS1LcUdqRklWSGVwVWFTdldxOWVmWDNlRUlScjNoOGk1SUNjaFZnWWRWdTJfTmIzdnRBUGQzejdCa1QzSXJua3A0RC1mZ0xWNVJyRnJXbXRoQ0VYVXgta3c5YktZY0tNU0tGOUNTdWpMb1NRQ2lTemlHX0tQRzNqcFdwOHgxSEkyeHl4T00xM0FnSmcyZjNVV0tzVUdTNGgzb3pIV01uckhISzFnWktjQTJrUQ?oc=5",
-      "date": "Tue, 15 Jul 2025 07:00:00 GMT",
+      "title": "Hybe drives K-pop 2.0 with multi-labels, multi-homes, and Weverse data",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDJBU01ka1ZtTVd3b0ROZmt2WDBhTXJCaTU4VUhjRjJlVXYzSVhRWnNQazVKblRGWmtta2I0X1c1a2E4SGJCdVJNNHVfS2tZOVZSWFVjRHRtNi1vQjh2YzBSMGQ0UlE0eGp0bzRnUkpTcS0zRGp2TzFUblAtUk94ZGhR0gGWAUFVX3lxTE90OHV3dEl4cUVRcWtJdW1JeFRFa2lZUENWTHpPaThCcENvVEk2M25VYk01S2JZOXh2WmtnVE9wWVFFanZTYWZSOWJzX0lMTC1oaGxLVjZLRVBBSWxub0tKZ3VKR2Zqek5nMWZpd1Q5ckstS2h6bk9OLTI2V21hM3R4WWJTSF8zb0RrZWJzM2JkU3JwbEU0Zw?oc=5",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
       "snippet": "",
       "side": "for",
       "confidence": 2
@@ -194,19 +194,19 @@
       "confidence": 4
     },
     {
-      "title": "The agency shared updates regarding the K-pop girl group's status on December 29, 2025, saying that it dropped Danielle as a member of NewJeans.\n\n\"In Danielle's case, we determined that it would be difficult to continue together as a NewJeans member and an ADOR artist, and today we notified her of the termination of her exclusive contract,\" ADOR's statement, as translated by K-entertainment outlet Soompi, read. | via PhilSTAR Life\n\nFULL STORY: https://tinyurl.com/4jnjnt8t - Facebook",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXJ6d25QMDJTZE5RYmR5VHJSaUNvaC1OQ05iX0ViVG9wYklNMzNTRG1idFNjekx6MEtGak9aTGstdE9ZTGFjSFJKQ3lrZ3NrczdiVHA4T2Z3NFQ2c0VVVlRNT2sxTTNHdDV6RV92QS11NEpuNWRHYW00aW9PREZ5XzBwUlpiVEZJTktQczBQNDhyclUzRFFhV3R4YUJXaDZFTEFkSnlLdGdFWklWdHFXUkM3bVlqYkFDUmtZOXlNUHVEejBNRFd1RVZLTm9iMDNoZTZCeFpNSzBOYlU?oc=5",
-      "date": "Sun, 28 Dec 2025 08:00:00 GMT",
+      "title": "Australian K-pop idol Danielle dropped from NewJeans and sued by label",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUZkWjVwWDNsem9ya0lzNFQ3OUFLTlF3YUM5VnBqMDUxQkxidUJwWnljQXJVYzd0X1BMYjFjM2VKekt2VnYyRnV5Nk1salkxV3Riell3cDh3Zkx1RF9pSlZzZnJxS21hUjJEMmVTSzVqamtqY3RueS1oRDBxeVJNdXhxRlFyLXlCMUppdnFIdlJGejlmOWlTWUIyWk1hWlZxcEhYX0pETG92TFBySE1KczRNSQ?oc=5",
+      "date": "Thu, 01 Jan 2026 08:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 4
     },
     {
-      "title": "Australian K-pop idol Danielle dropped from NewJeans and sued by label",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUZkWjVwWDNsem9ya0lzNFQ3OUFLTlF3YUM5VnBqMDUxQkxidUJwWnljQXJVYzd0X1BMYjFjM2VKekt2VnYyRnV5Nk1salkxV3Riell3cDh3Zkx1RF9pSlZzZnJxS21hUjJEMmVTSzVqamtqY3RueS1oRDBxeVJNdXhxRlFyLXlCMUppdnFIdlJGejlmOWlTWUIyWk1hWlZxcEhYX0pETG92TFBySE1KczRNSQ?oc=5",
-      "date": "Wed, 31 Dec 2025 08:00:00 GMT",
+      "title": "The agency shared updates regarding the K-pop girl group's status on December 29, 2025, saying that it dropped Danielle as a member of NewJeans.\n\n\"In Danielle's case, we determined that it would be difficult to continue together as a NewJeans member and an ADOR artist, and today we notified her of the termination of her exclusive contract,\" ADOR's statement, as translated by K-entertainment outlet Soompi, read. | via PhilSTAR Life\n\nFULL STORY: https://tinyurl.com/4jnjnt8t - Facebook",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXJ6d25QMDJTZE5RYmR5VHJSaUNvaC1OQ05iX0ViVG9wYklNMzNTRG1idFNjekx6MEtGak9aTGstdE9ZTGFjSFJKQ3lrZ3NrczdiVHA4T2Z3NFQ2c0VVVlRNT2sxTTNHdDV6RV92QS11NEpuNWRHYW00aW9PREZ5XzBwUlpiVEZJTktQczBQNDhyclUzRFFhV3R4YUJXaDZFTEFkSnlLdGdFWklWdHFXUkM3bVlqYkFDUmtZOXlNUHVEejBNRFd1RVZLTm9iMDNoZTZCeFpNSzBOYlU?oc=5",
+      "date": "Sun, 28 Dec 2025 08:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 4
@@ -257,19 +257,19 @@
       "confidence": 2
     },
     {
-      "title": "South Korea passed a bill to protect underage K-pop idols from exploitation",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa0F5Tk9ZbGphYlJjY3lSU1Vxd3dsSnhTTXMybTdWZ0FKQV9vc3J4Z01pczY1eFZraE9YT3NRR05vWWs5VkNOWXRzaFBiNElmU1hJYjRWWDBLcDQxbURST0VnTGpBMThrb3pueWFWMWxOVFF4d2lISmc2NDFoMkVyVFBKOWFNdw?oc=5",
-      "date": "Mon, 24 Apr 2023 07:00:00 GMT",
+      "title": "Notes from yet another K-Pop contract dispute — The Idol Cast and other writings",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5mOEZIa0NDX21lUzQyNlBTU1hlUEN3WVdoMVBBVXRuNnVrMEhsb1BPM2xNTW1pWWpTcmJ3?oc=5",
+      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 2
     },
     {
-      "title": "Virtual idols win lawsuit for damages from online comments",
-      "source": "Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXloU0lLWHEwQlplcE5XWTIyYVphWlRKbWV5TjdTWUhNM3FIeUZ2S0R6X2NJTHlSS1ZUNWk5QlVmaHp4WGJJQkRpRXZCU2JxZ3dyVXl5OEdWNmxZSm5Za3J1UWxPWUQ1U0lCQnVuQnpXamlNTE5tejhpMzJzN0pURVJSYjVRM1VtaV9CUGtpRkxIWjZTYTJYU3JfMWFWM0piZmRCUnp5Q1d2LS1N?oc=5",
-      "date": "Wed, 17 Sep 2025 07:00:00 GMT",
+      "title": "THANK YOU FOR LETTING US BE PART OF YOUR YOUTH, MARK LEE 💚\n \nDays after announcing his departure from NCT and label SM Entertainment, this Wednesday, April 8, K-pop star Mark Lee's exclusive contract will end. - Facebook",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNlVrWnJkR0cxVXhmSnFKa285NU4yN20xNFpzTnA0YmJMWFdNeFl1YnM4M0ZUYzVTX1VyMzdNbkhvN0pVbl9pZUo0OUZ2dkVHeW82OG8zWHJFUVlnbk1vWjhBVk1zcnAxbkVQLUhZNWs1YXc5VUVxVHhWQm9ib2lndGRHSDNfQ0stNjQyNnJQMlNfTTM1Yk9faFd1bE9qUk91XzV2R1ZrazkyWXZ0VlF6UXpodndHbTRicXh2cUF0cml4QmRVNlpwYXA5Mlp2akZMbWtBdy0zTQ?oc=5",
+      "date": "Tue, 07 Apr 2026 07:00:00 GMT",
       "snippet": "",
       "side": "against",
       "confidence": 2
